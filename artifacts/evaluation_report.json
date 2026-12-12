@@ -1,0 +1,1112 @@
+{
+  "final_model_with_domain_extra": {
+    "external_test": {
+      "dataset": "external_test",
+      "overall": {
+        "n_samples": 497,
+        "label_counts": {
+          "0_negative": 249,
+          "1_positive": 248
+        },
+        "macro_f1": 0.9859,
+        "accuracy": 0.9859,
+        "neg_precision": 0.9919,
+        "neg_recall": 0.9799,
+        "neg_f1": 0.9859,
+        "pos_f1": 0.986,
+        "manual_review_rate": 0.0121,
+        "confusion_matrix_labels_0_1": [
+          [
+            244,
+            5
+          ],
+          [
+            2,
+            246
+          ]
+        ],
+        "roc_auc": 0.9993
+      },
+      "error_count": 7,
+      "errors": [
+        {
+          "text": "produk dan penjual tidak masalah, kurir yang bermasalah",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.222,
+          "confidence": 0.778,
+          "service_category": null,
+          "source": "courier_delivery_public"
+        },
+        {
+          "text": "repon dan pengiriman biasanya aja tidak cepat, buat barang kualitas lumayan tetapi ada kena lem bagian kanan seperti di foto harus nya di cek lagi sebelum dikirim kotak juga hancur banget rapi",
+          "true_label": 0,
+          "pred_label": 1,
+          "prob_positive": 0.527,
+          "confidence": 0.527,
+          "service_category": null,
+          "source": "courier_delivery_public"
+        },
+        {
+          "text": "tolong setiap pengiriman di cek keberadaannya. Terima Kasih",
+          "true_label": 0,
+          "pred_label": 1,
+          "prob_positive": 0.7452,
+          "confidence": 0.7452,
+          "service_category": null,
+          "source": "courier_delivery_public"
+        },
+        {
+          "text": "pengiriman lambat, seminggu baru sampai. bagi yang membutuhkan cepat lebih baik beli di supermarket langsung",
+          "true_label": 0,
+          "pred_label": 1,
+          "prob_positive": 0.7861,
+          "confidence": 0.7861,
+          "service_category": null,
+          "source": "courier_delivery_public"
+        },
+        {
+          "text": "barang sesuai, tapi pengiriman masalah mustinya gran cepat jadi nunda 3 hari",
+          "true_label": 0,
+          "pred_label": 1,
+          "prob_positive": 0.7929,
+          "confidence": 0.7929,
+          "service_category": null,
+          "source": "courier_delivery_public"
+        },
+        {
+          "text": "barang nya seperti bekas ya agan. tapi pengiriman cepat",
+          "true_label": 0,
+          "pred_label": 1,
+          "prob_positive": 0.716,
+          "confidence": 0.716,
+          "service_category": null,
+          "source": "courier_delivery_public"
+        },
+        {
+          "text": "toko ini luar biasanya keren kalau buat saya, bisa retur barang bahkan sampai dikirim balik dan uang pengiriman ditanggung tokonya. 2 jempol",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.2165,
+          "confidence": 0.7835,
+          "service_category": null,
+          "source": "courier_delivery_public"
+        }
+      ]
+    },
+    "disuruhsuruh_test": {
+      "dataset": "disuruhsuruh_test",
+      "overall": {
+        "n_samples": 125,
+        "label_counts": {
+          "0_negative": 25,
+          "1_positive": 100
+        },
+        "macro_f1": 0.8408,
+        "accuracy": 0.88,
+        "neg_precision": 0.6316,
+        "neg_recall": 0.96,
+        "neg_f1": 0.7619,
+        "pos_f1": 0.9198,
+        "manual_review_rate": 0.176,
+        "confusion_matrix_labels_0_1": [
+          [
+            24,
+            1
+          ],
+          [
+            14,
+            86
+          ]
+        ],
+        "roc_auc": 0.9776
+      },
+      "by_service_category": {
+        "antar_barang_mobil": {
+          "n_samples": 25,
+          "label_counts": {
+            "0_negative": 0,
+            "1_positive": 25
+          },
+          "macro_f1": 0.4444,
+          "accuracy": 0.8,
+          "neg_precision": 0.0,
+          "neg_recall": 0.0,
+          "neg_f1": 0.0,
+          "pos_f1": 0.8889,
+          "manual_review_rate": 0.16,
+          "confusion_matrix_labels_0_1": [
+            [
+              0,
+              0
+            ],
+            [
+              5,
+              20
+            ]
+          ],
+          "roc_auc": null
+        },
+        "antar_barang_motor": {
+          "n_samples": 25,
+          "label_counts": {
+            "0_negative": 0,
+            "1_positive": 25
+          },
+          "macro_f1": 0.4681,
+          "accuracy": 0.88,
+          "neg_precision": 0.0,
+          "neg_recall": 0.0,
+          "neg_f1": 0.0,
+          "pos_f1": 0.9362,
+          "manual_review_rate": 0.2,
+          "confusion_matrix_labels_0_1": [
+            [
+              0,
+              0
+            ],
+            [
+              3,
+              22
+            ]
+          ],
+          "roc_auc": null
+        },
+        "cleaning": {
+          "n_samples": 50,
+          "label_counts": {
+            "0_negative": 25,
+            "1_positive": 25
+          },
+          "macro_f1": 0.94,
+          "accuracy": 0.94,
+          "neg_precision": 0.9231,
+          "neg_recall": 0.96,
+          "neg_f1": 0.9412,
+          "pos_f1": 0.9388,
+          "manual_review_rate": 0.16,
+          "confusion_matrix_labels_0_1": [
+            [
+              24,
+              1
+            ],
+            [
+              2,
+              23
+            ]
+          ],
+          "roc_auc": 0.9936
+        },
+        "titip_beli": {
+          "n_samples": 25,
+          "label_counts": {
+            "0_negative": 0,
+            "1_positive": 25
+          },
+          "macro_f1": 0.4565,
+          "accuracy": 0.84,
+          "neg_precision": 0.0,
+          "neg_recall": 0.0,
+          "neg_f1": 0.0,
+          "pos_f1": 0.913,
+          "manual_review_rate": 0.2,
+          "confusion_matrix_labels_0_1": [
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              21
+            ]
+          ],
+          "roc_auc": null
+        }
+      },
+      "error_count": 15,
+      "errors": [
+        {
+          "text": "Kurir sabar nunggu penerima keluar rumah tanpa ngeluh sama sekali.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.3525,
+          "confidence": 0.6475,
+          "service_category": "antar_barang_motor",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Kamar mandi jadi harum dan bebas lumut setelah dikerjakan petugas.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.4672,
+          "confidence": 0.5328,
+          "service_category": "cleaning",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Armada datang lebih awal dari jadwal yang dipesan, sangat menghargai waktu.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.2134,
+          "confidence": 0.7866,
+          "service_category": "antar_barang_mobil",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Pelayanan ramah, barang fragile dibungkus ulang biar gak goyang di motor.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.4248,
+          "confidence": 0.5752,
+          "service_category": "antar_barang_motor",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Driver motornya komunikatif banget pas titik lokasi agak masuk gang.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.4544,
+          "confidence": 0.5456,
+          "service_category": "antar_barang_motor",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Supir dan helper kompak bekerja sama, proses bongkar muat selesai dalam sekejap.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.4373,
+          "confidence": 0.5627,
+          "service_category": "antar_barang_mobil",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Helper teliti memastikan semua kardus pindahan terikat kencang di bak mobil.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.4802,
+          "confidence": 0.5198,
+          "service_category": "antar_barang_mobil",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Kurir sabar mengantre di kasir mall yang ramai demi membelikan pesanan saya.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.478,
+          "confidence": 0.522,
+          "service_category": "titip_beli",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Kurir teliti mengecek tanggal kedaluwarsa makanan sebelum dibayar di kasir.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.4348,
+          "confidence": 0.5652,
+          "service_category": "titip_beli",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Tarif transparan sudah termasuk jasa helper, tidak ada biaya tambahan aneh-aneh.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.4229,
+          "confidence": 0.5771,
+          "service_category": "antar_barang_mobil",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Debu hanya disapu sekilas tanpa dipel dengan bersih.",
+          "true_label": 0,
+          "pred_label": 1,
+          "prob_positive": 0.5289,
+          "confidence": 0.5289,
+          "service_category": "cleaning",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Supir hafal akses jalan besar di Samarinda sehingga terhindar dari macet.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.4824,
+          "confidence": 0.5176,
+          "service_category": "antar_barang_mobil",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Peralatan yang digunakan bersih dan cairan pembersihnya wangi tidak menyengat.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.4959,
+          "confidence": 0.5041,
+          "service_category": "cleaning",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Kurir berinisiatif mencarikan alternatif toko terdekat saat toko pertama tutup.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.2178,
+          "confidence": 0.7822,
+          "service_category": "titip_beli",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Layanan andalan kalau lagi malas keluar rumah pas cuaca panas di Samarinda.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.2223,
+          "confidence": 0.7777,
+          "service_category": "titip_beli",
+          "source": "synthetic_disuruhsuruh"
+        }
+      ]
+    },
+    "tandon_titip_test": {
+      "dataset": "tandon_titip_test",
+      "overall": {
+        "n_samples": 40,
+        "label_counts": {
+          "0_negative": 20,
+          "1_positive": 20
+        },
+        "macro_f1": 0.925,
+        "accuracy": 0.925,
+        "neg_precision": 0.9474,
+        "neg_recall": 0.9,
+        "neg_f1": 0.9231,
+        "pos_f1": 0.9268,
+        "manual_review_rate": 0.075,
+        "confusion_matrix_labels_0_1": [
+          [
+            18,
+            2
+          ],
+          [
+            1,
+            19
+          ]
+        ],
+        "roc_auc": 0.9825
+      },
+      "by_service_category": {
+        "cleaning_tandon_air": {
+          "n_samples": 30,
+          "label_counts": {
+            "0_negative": 15,
+            "1_positive": 15
+          },
+          "macro_f1": 0.8999,
+          "accuracy": 0.9,
+          "neg_precision": 0.9286,
+          "neg_recall": 0.8667,
+          "neg_f1": 0.8966,
+          "pos_f1": 0.9032,
+          "manual_review_rate": 0.0667,
+          "confusion_matrix_labels_0_1": [
+            [
+              13,
+              2
+            ],
+            [
+              1,
+              14
+            ]
+          ],
+          "roc_auc": 0.9778
+        },
+        "titip_beli": {
+          "n_samples": 10,
+          "label_counts": {
+            "0_negative": 5,
+            "1_positive": 5
+          },
+          "macro_f1": 1.0,
+          "accuracy": 1.0,
+          "neg_precision": 1.0,
+          "neg_recall": 1.0,
+          "neg_f1": 1.0,
+          "pos_f1": 1.0,
+          "manual_review_rate": 0.1,
+          "confusion_matrix_labels_0_1": [
+            [
+              5,
+              0
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "roc_auc": 1.0
+        }
+      },
+      "error_count": 3,
+      "errors": [
+        {
+          "text": "Tutup tandon dipasang rapat kembali dan area dak sekitar toren disiram bersih setelah selesai kerja.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.4919,
+          "confidence": 0.5081,
+          "service_category": "cleaning_tandon_air",
+          "source": "curated_disuruhsuruh_test"
+        },
+        {
+          "text": "Pelampung toren rusak setelah dibersihkan sehingga air meluap terus dari atap rumah.",
+          "true_label": 0,
+          "pred_label": 1,
+          "prob_positive": 0.665,
+          "confidence": 0.665,
+          "service_category": "cleaning_tandon_air",
+          "source": "curated_disuruhsuruh_test"
+        },
+        {
+          "text": "Lantai dan tangga rumah dibiarkan kotor berceceran air lumpur bekas kurasan toren.",
+          "true_label": 0,
+          "pred_label": 1,
+          "prob_positive": 0.6936,
+          "confidence": 0.6936,
+          "service_category": "cleaning_tandon_air",
+          "source": "curated_disuruhsuruh_test"
+        }
+      ]
+    }
+  },
+  "ablation_base_train_only": {
+    "external_test": {
+      "dataset": "external_test",
+      "overall": {
+        "n_samples": 497,
+        "label_counts": {
+          "0_negative": 249,
+          "1_positive": 248
+        },
+        "macro_f1": 0.9859,
+        "accuracy": 0.9859,
+        "neg_precision": 0.9919,
+        "neg_recall": 0.9799,
+        "neg_f1": 0.9859,
+        "pos_f1": 0.986,
+        "manual_review_rate": 0.0161,
+        "confusion_matrix_labels_0_1": [
+          [
+            244,
+            5
+          ],
+          [
+            2,
+            246
+          ]
+        ],
+        "roc_auc": 0.9994
+      },
+      "error_count": 7,
+      "errors": [
+        {
+          "text": "produk dan penjual tidak masalah, kurir yang bermasalah",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.2071,
+          "confidence": 0.7929,
+          "service_category": null,
+          "source": "courier_delivery_public"
+        },
+        {
+          "text": "klamaan di pengiriman. pesanan urgent pagi pakai ojek online dibiarkan sampai, malah dikirim tiki? besok nya br",
+          "true_label": 0,
+          "pred_label": 1,
+          "prob_positive": 0.5106,
+          "confidence": 0.5106,
+          "service_category": null,
+          "source": "courier_delivery_public"
+        },
+        {
+          "text": "tolong setiap pengiriman di cek keberadaannya. Terima Kasih",
+          "true_label": 0,
+          "pred_label": 1,
+          "prob_positive": 0.7591,
+          "confidence": 0.7591,
+          "service_category": null,
+          "source": "courier_delivery_public"
+        },
+        {
+          "text": "tolong tingkatkan respons cepat. minta dikirim gojek sama hari malah sampai nya besok",
+          "true_label": 0,
+          "pred_label": 1,
+          "prob_positive": 0.5165,
+          "confidence": 0.5165,
+          "service_category": null,
+          "source": "courier_delivery_public"
+        },
+        {
+          "text": "barang sesuai, tapi pengiriman masalah mustinya gran cepat jadi nunda 3 hari",
+          "true_label": 0,
+          "pred_label": 1,
+          "prob_positive": 0.8496,
+          "confidence": 0.8496,
+          "service_category": null,
+          "source": "courier_delivery_public"
+        },
+        {
+          "text": "barang nya seperti bekas ya agan. tapi pengiriman cepat",
+          "true_label": 0,
+          "pred_label": 1,
+          "prob_positive": 0.8293,
+          "confidence": 0.8293,
+          "service_category": null,
+          "source": "courier_delivery_public"
+        },
+        {
+          "text": "toko ini luar biasanya keren kalau buat saya, bisa retur barang bahkan sampai dikirim balik dan uang pengiriman ditanggung tokonya. 2 jempol",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.1893,
+          "confidence": 0.8107,
+          "service_category": null,
+          "source": "courier_delivery_public"
+        }
+      ]
+    },
+    "disuruhsuruh_test": {
+      "dataset": "disuruhsuruh_test",
+      "overall": {
+        "n_samples": 125,
+        "label_counts": {
+          "0_negative": 25,
+          "1_positive": 100
+        },
+        "macro_f1": 0.7169,
+        "accuracy": 0.752,
+        "neg_precision": 0.4464,
+        "neg_recall": 1.0,
+        "neg_f1": 0.6173,
+        "pos_f1": 0.8166,
+        "manual_review_rate": 0.224,
+        "confusion_matrix_labels_0_1": [
+          [
+            25,
+            0
+          ],
+          [
+            31,
+            69
+          ]
+        ],
+        "roc_auc": 0.9272
+      },
+      "by_service_category": {
+        "antar_barang_mobil": {
+          "n_samples": 25,
+          "label_counts": {
+            "0_negative": 0,
+            "1_positive": 25
+          },
+          "macro_f1": 0.4186,
+          "accuracy": 0.72,
+          "neg_precision": 0.0,
+          "neg_recall": 0.0,
+          "neg_f1": 0.0,
+          "pos_f1": 0.8372,
+          "manual_review_rate": 0.32,
+          "confusion_matrix_labels_0_1": [
+            [
+              0,
+              0
+            ],
+            [
+              7,
+              18
+            ]
+          ],
+          "roc_auc": null
+        },
+        "antar_barang_motor": {
+          "n_samples": 25,
+          "label_counts": {
+            "0_negative": 0,
+            "1_positive": 25
+          },
+          "macro_f1": 0.4186,
+          "accuracy": 0.72,
+          "neg_precision": 0.0,
+          "neg_recall": 0.0,
+          "neg_f1": 0.0,
+          "pos_f1": 0.8372,
+          "manual_review_rate": 0.16,
+          "confusion_matrix_labels_0_1": [
+            [
+              0,
+              0
+            ],
+            [
+              7,
+              18
+            ]
+          ],
+          "roc_auc": null
+        },
+        "cleaning": {
+          "n_samples": 50,
+          "label_counts": {
+            "0_negative": 25,
+            "1_positive": 25
+          },
+          "macro_f1": 0.8572,
+          "accuracy": 0.86,
+          "neg_precision": 0.7812,
+          "neg_recall": 1.0,
+          "neg_f1": 0.8772,
+          "pos_f1": 0.8372,
+          "manual_review_rate": 0.12,
+          "confusion_matrix_labels_0_1": [
+            [
+              25,
+              0
+            ],
+            [
+              7,
+              18
+            ]
+          ],
+          "roc_auc": 0.936
+        },
+        "titip_beli": {
+          "n_samples": 25,
+          "label_counts": {
+            "0_negative": 0,
+            "1_positive": 25
+          },
+          "macro_f1": 0.375,
+          "accuracy": 0.6,
+          "neg_precision": 0.0,
+          "neg_recall": 0.0,
+          "neg_f1": 0.0,
+          "pos_f1": 0.75,
+          "manual_review_rate": 0.4,
+          "confusion_matrix_labels_0_1": [
+            [
+              0,
+              0
+            ],
+            [
+              10,
+              15
+            ]
+          ],
+          "roc_auc": null
+        }
+      },
+      "error_count": 31,
+      "errors": [
+        {
+          "text": "Kurir sabar nunggu penerima keluar rumah tanpa ngeluh sama sekali.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.1033,
+          "confidence": 0.8967,
+          "service_category": "antar_barang_motor",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Kamar mandi jadi harum dan bebas lumut setelah dikerjakan petugas.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.3354,
+          "confidence": 0.6646,
+          "service_category": "cleaning",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Pesanan titip beli banyak item tapi tidak ada satu pun yang terlewat.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.1104,
+          "confidence": 0.8896,
+          "service_category": "titip_beli",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Armada datang lebih awal dari jadwal yang dipesan, sangat menghargai waktu.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.1121,
+          "confidence": 0.8879,
+          "service_category": "antar_barang_mobil",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Petugas mau mendengarkan arahan area mana saja yang perlu diprioritaskan.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.2521,
+          "confidence": 0.7479,
+          "service_category": "cleaning",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Layanan antar barang motor paling praktis dan terpercaya di Samarinda.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.3416,
+          "confidence": 0.6584,
+          "service_category": "antar_barang_motor",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Pelayanan ramah, barang fragile dibungkus ulang biar gak goyang di motor.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.1822,
+          "confidence": 0.8178,
+          "service_category": "antar_barang_motor",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Belanjaan di Pasar Segiri lengkap semua sesuai catatan dan masih segar-segar.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.4826,
+          "confidence": 0.5174,
+          "service_category": "titip_beli",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Pesan pickup mendadak buat angkut stok toko langsung dapat armada dalam 20 menit.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.3865,
+          "confidence": 0.6135,
+          "service_category": "antar_barang_mobil",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Driver motornya komunikatif banget pas titik lokasi agak masuk gang.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.2274,
+          "confidence": 0.7726,
+          "service_category": "antar_barang_motor",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Kirim makanan panas pakai layanan urgent beneran ngebut tapi tetap aman.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.4197,
+          "confidence": 0.5803,
+          "service_category": "antar_barang_motor",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Supir dan helper kompak bekerja sama, proses bongkar muat selesai dalam sekejap.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.3863,
+          "confidence": 0.6137,
+          "service_category": "antar_barang_mobil",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Fee jasa titip beli sangat terjangkau, menghemat waktu saya yang lagi sibuk kerja.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.4149,
+          "confidence": 0.5851,
+          "service_category": "titip_beli",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Helper teliti memastikan semua kardus pindahan terikat kencang di bak mobil.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.3025,
+          "confidence": 0.6975,
+          "service_category": "antar_barang_mobil",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Kurir sabar mengantre di kasir mall yang ramai demi membelikan pesanan saya.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.2929,
+          "confidence": 0.7071,
+          "service_category": "titip_beli",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Kurir teliti mengecek tanggal kedaluwarsa makanan sebelum dibayar di kasir.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.3797,
+          "confidence": 0.6203,
+          "service_category": "titip_beli",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Tarif transparan sudah termasuk jasa helper, tidak ada biaya tambahan aneh-aneh.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.1391,
+          "confidence": 0.8609,
+          "service_category": "antar_barang_mobil",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Kamar kos yang tadinya berantakan dan berdebu langsung rapi seperti baru.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.1825,
+          "confidence": 0.8175,
+          "service_category": "cleaning",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Supir hafal akses jalan besar di Samarinda sehingga terhindar dari macet.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.3432,
+          "confidence": 0.6568,
+          "service_category": "antar_barang_mobil",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Titip beli makanan viral yang antreannya panjang tetap dilayani dengan sabar.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.3047,
+          "confidence": 0.6953,
+          "service_category": "titip_beli",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Peralatan yang digunakan bersih dan cairan pembersihnya wangi tidak menyengat.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.19,
+          "confidence": 0.81,
+          "service_category": "cleaning",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Tarif jelas dan transparan sejak awal pesan, kurirnya juga jujur.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.3127,
+          "confidence": 0.6873,
+          "service_category": "antar_barang_motor",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Biaya transparan sesuai paket durasi yang dipilih, tidak ada pungutan liar.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.1781,
+          "confidence": 0.8219,
+          "service_category": "cleaning",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Gak pernah kecewa pakai jasa antar motor ini, selalu amanah.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.4379,
+          "confidence": 0.5621,
+          "service_category": "antar_barang_motor",
+          "source": "synthetic_disuruhsuruh"
+        },
+        {
+          "text": "Biaya jasa sangat sepadan dengan kerumitan mencari barang di toko bangunan.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.4857,
+          "confidence": 0.5143,
+          "service_category": "titip_beli",
+          "source": "synthetic_disuruhsuruh"
+        }
+      ]
+    },
+    "tandon_titip_test": {
+      "dataset": "tandon_titip_test",
+      "overall": {
+        "n_samples": 40,
+        "label_counts": {
+          "0_negative": 20,
+          "1_positive": 20
+        },
+        "macro_f1": 0.7103,
+        "accuracy": 0.725,
+        "neg_precision": 0.6552,
+        "neg_recall": 0.95,
+        "neg_f1": 0.7755,
+        "pos_f1": 0.6452,
+        "manual_review_rate": 0.25,
+        "confusion_matrix_labels_0_1": [
+          [
+            19,
+            1
+          ],
+          [
+            10,
+            10
+          ]
+        ],
+        "roc_auc": 0.96
+      },
+      "by_service_category": {
+        "cleaning_tandon_air": {
+          "n_samples": 30,
+          "label_counts": {
+            "0_negative": 15,
+            "1_positive": 15
+          },
+          "macro_f1": 0.6411,
+          "accuracy": 0.6667,
+          "neg_precision": 0.6087,
+          "neg_recall": 0.9333,
+          "neg_f1": 0.7368,
+          "pos_f1": 0.5455,
+          "manual_review_rate": 0.2333,
+          "confusion_matrix_labels_0_1": [
+            [
+              14,
+              1
+            ],
+            [
+              9,
+              6
+            ]
+          ],
+          "roc_auc": 0.9422
+        },
+        "titip_beli": {
+          "n_samples": 10,
+          "label_counts": {
+            "0_negative": 5,
+            "1_positive": 5
+          },
+          "macro_f1": 0.899,
+          "accuracy": 0.9,
+          "neg_precision": 0.8333,
+          "neg_recall": 1.0,
+          "neg_f1": 0.9091,
+          "pos_f1": 0.8889,
+          "manual_review_rate": 0.3,
+          "confusion_matrix_labels_0_1": [
+            [
+              5,
+              0
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "roc_auc": 1.0
+        }
+      },
+      "error_count": 11,
+      "errors": [
+        {
+          "text": "Kuras toren air hasilnya bersih maksimal, lumut di dinding dalam hilang semua dan air kembali jernih.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.2079,
+          "confidence": 0.7921,
+          "service_category": "cleaning_tandon_air",
+          "source": "curated_disuruhsuruh_test"
+        },
+        {
+          "text": "Lumpur dan kotoran di dasar tandon air disedot sampai tuntas, air keran gak bau lagi sekarang.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.2633,
+          "confidence": 0.7367,
+          "service_category": "cleaning_tandon_air",
+          "source": "curated_disuruhsuruh_test"
+        },
+        {
+          "text": "Sangat terbantu sama jasa cleaning tandon air, teknisi telaten bilas ulang sampai air benar-benar bening.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.4556,
+          "confidence": 0.5444,
+          "service_category": "cleaning_tandon_air",
+          "source": "curated_disuruhsuruh_test"
+        },
+        {
+          "text": "Tutup tandon dipasang rapat kembali dan area dak sekitar toren disiram bersih setelah selesai kerja.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.3089,
+          "confidence": 0.6911,
+          "service_category": "cleaning_tandon_air",
+          "source": "curated_disuruhsuruh_test"
+        },
+        {
+          "text": "Air mandi langsung terasa segar dan bebas endapan kuning setelah tandon dikuras bersih.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.4267,
+          "confidence": 0.5733,
+          "service_category": "cleaning_tandon_air",
+          "source": "curated_disuruhsuruh_test"
+        },
+        {
+          "text": "Meskipun akses ke tandon lumayan sempit, petugas tetap sabar menyikat lumut di seluruh sisi dalam.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.4351,
+          "confidence": 0.5649,
+          "service_category": "cleaning_tandon_air",
+          "source": "curated_disuruhsuruh_test"
+        },
+        {
+          "text": "Tandon air berkapasitas besar bersih mengkilap lagi dalam waktu pengerjaan yang sesuai estimasi.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.4708,
+          "confidence": 0.5292,
+          "service_category": "cleaning_tandon_air",
+          "source": "curated_disuruhsuruh_test"
+        },
+        {
+          "text": "Kualitas air rumah membaik drastis sesudah toren dikuras menyeluruh dan pipa keluarnya dibersihkan.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.4943,
+          "confidence": 0.5057,
+          "service_category": "cleaning_tandon_air",
+          "source": "curated_disuruhsuruh_test"
+        },
+        {
+          "text": "Datang tepat waktu, tidak berisik, dan tidak menyisakan genangan lumpur di lantai atap setelah kuras toren.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.4039,
+          "confidence": 0.5961,
+          "service_category": "cleaning_tandon_air",
+          "source": "curated_disuruhsuruh_test"
+        },
+        {
+          "text": "Lantai dan tangga rumah dibiarkan kotor berceceran air lumpur bekas kurasan toren.",
+          "true_label": 0,
+          "pred_label": 1,
+          "prob_positive": 0.6357,
+          "confidence": 0.6357,
+          "service_category": "cleaning_tandon_air",
+          "source": "curated_disuruhsuruh_test"
+        },
+        {
+          "text": "Kurir titip beli gercep konfirmasi lewat chat pas ukuran produk yang dicari lagi kosong di rak.",
+          "true_label": 1,
+          "pred_label": 0,
+          "prob_positive": 0.3592,
+          "confidence": 0.6408,
+          "service_category": "titip_beli",
+          "source": "curated_disuruhsuruh_test"
+        }
+      ]
+    }
+  }
+}

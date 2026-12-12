@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.git/
+.gitignore
+.venv/
+venv/
+data/
+notebooks/
+tests/
+requirements-dev.txt
+artifacts/sentiment_pipeline_base_only.joblib
+artifacts/evaluation_report.json
+README_INTEGRATION.md

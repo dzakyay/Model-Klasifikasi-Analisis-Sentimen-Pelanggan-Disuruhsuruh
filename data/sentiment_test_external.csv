@@ -1,0 +1,498 @@
+text,label,source
+"Tim cleaningnya telaten nyikat kamar mandi sampai kinclong, rumah jadi wangi dan nyaman lagi.",1,local_service_corpus
+"Mas kurirnya mengeluh pas diminta antar ke alamat masuk gang, pesanan jadi berantakan.",0,local_service_corpus
+"Supirnya bantu bawain barang sampai depan pintu, cocok buat kirim pesanan harian.",1,local_service_corpus
+"Jasa bersih-bersihnya bersih banget nyapu dan ngepel lantainya, sangat puas dengan hasil kerjanya.",1,local_service_corpus
+"Kurirnya kurang ramah dan terkesan buru-buru, pesanan jadi berantakan.",0,local_service_corpus
+"Supirnya datang tepat waktu sesuai jadwal, gak nyesel pakai jasa ini.",1,local_service_corpus
+"Drivernya fast respon dan gak pake lama, paket sampai dengan aman.",1,local_service_corpus
+"Kurirnya lama banget datangnya hampir sejam, mohon diperbaiki lagi ke depannya.",0,local_service_corpus
+"Mas kurirnya kurang komunikatif sama sekali, kapok pesan pas jam sibuk.",0,local_service_corpus
+"Admin dan kurirnya kurang ramah dan terkesan buru-buru, ongkir terasa mahal kalau pelayanannya begini.",0,local_service_corpus
+"Mas kurirnya nyetirnya hati-hati banget, sangat direkomendasikan!",1,local_service_corpus
+pengiriman cepat. barang berfungsi Terima Kasih,1,courier_delivery_public
+"Petugas cleaningnya datang tepat waktu bawa alat lengkap, sangat puas dengan hasil kerjanya.",1,local_service_corpus
+"Armadanya telat jauh dari estimasi waktu, tidak sesuai dengan ekspektasi awal.",0,local_service_corpus
+"Mas kurirnya gercep banget dan ramah, paket sampai dengan aman.",1,local_service_corpus
+sellernya ramah dan kooperatif. ada kesalahan pilihan kiriman dari saya sehingga barang sampai tidak bagus lagi tapi diganti dengan baru hanya membayar ongkir Terima Kasih Anda,1,courier_delivery_public
+"Kurirnya teliti ngecek pesanan sebelum jalan, pesanan lengkap sesuai catatan.",1,local_service_corpus
+"Admin dan kurirnya kurang ramah dan terkesan buru-buru, bikin pelanggan nunggu kelamaan.",0,local_service_corpus
+barang sesuai dan pengiriman tepat waktu,1,courier_delivery_public
+"Drivernya kurang komunikatif sama sekali, ongkir terasa mahal kalau pelayanannya begini.",0,local_service_corpus
+"Jasa bersih-bersihnya bersih banget nyapu dan ngepel lantainya, hasilnya memuaskan banget.",1,local_service_corpus
+"Supirnya kurang komunikatif sama sekali, dus paket jadi penyok pas sampai.",0,local_service_corpus
+"Mas kurirnya lama banget datangnya hampir sejam, ongkir terasa mahal kalau pelayanannya begini.",0,local_service_corpus
+"Kurirnya asal naruh paket tanpa konfirmasi, ongkir terasa mahal kalau pelayanannya begini.",0,local_service_corpus
+"Kurirnya bantu bawain barang sampai depan pintu, gak nyesel pakai jasa ini.",1,local_service_corpus
+"barang rapi pengiriman cepat, terima kasih",1,courier_delivery_public
+"pelayanan buruk sekali, pengiriman barang dan lama banget sampainya. kapok beli disini: di sini lagi tidak lagilagi",0,courier_delivery_public
+"saat di unboxing barang terlihat bagus tapi pas baru cek dengan seksama sticknya hancur dan bautnya hilang padahal pengemasan menggunakan kayu tidak ada penyok ps coba banyak game yang mau serta dalam waktu 5 mnt langsung mati sendiri saya masalahnya ternyata kipas menyala, tanya ke penjual hanya sekedarnya saja setelah komplain disuruh mengembalikan ksana untuk ongkir pp ditanggung sangat miris percaya toko meskipun ulasan buruk tetap tenyata datang tidak memuaskan",0,courier_delivery_public
+"Pelayanan antarnya gercep banget dan ramah, barang diterima dalam kondisi mulus.",1,local_service_corpus
+"Drivernya mengeluh pas diminta antar ke alamat masuk gang, sangat mengecewakan.",0,local_service_corpus
+"barang yang diterima cacat pada analog, untuk komplain tetap dilayani tetapi dari saya sendiri tidak dikirim kesana karena ribet dalam ongkir dan pengiriman nya. lain kali tidak apa di buka segelnya cek analognya sehingga perlu masalah complain balik sana lagi terima kasih",0,courier_delivery_public
+"Mas kurirnya kurang teliti baca catatan pesanan, tidak sesuai dengan ekspektasi awal.",0,local_service_corpus
+"Kurirnya fast respon dan gak pake lama, barang diterima dalam kondisi mulus.",1,local_service_corpus
+"Mas kurirnya datang tepat waktu sesuai jadwal, cocok buat kirim pesanan harian.",1,local_service_corpus
+"Kurirnya asal naruh paket tanpa konfirmasi, kecewa banget sama layanannya.",0,local_service_corpus
+barang sesuai pemesanan respons dan pengiriman cepat,1,courier_delivery_public
+"Tim cleaningnya nyikat kamar mandinya kurang bersih, lantai masih terasa lengket.",0,local_service_corpus
+"Mas kurirnya datang tepat waktu sesuai jadwal, gak nyesel pakai jasa ini.",1,local_service_corpus
+"Supirnya kurang ramah dan terkesan buru-buru, kapok pesan pas jam sibuk.",0,local_service_corpus
+"Armadanya sopan dan amanah, ongkirnya juga pas di kantong.",1,local_service_corpus
+"Supirnya fast respon dan gak pake lama, sangat memuaskan terima kasih!",1,local_service_corpus
+"Jasa kurirnya teliti ngecek pesanan sebelum jalan, sangat memuaskan terima kasih!",1,local_service_corpus
+"Armadanya kurang ramah dan terkesan buru-buru, ongkir terasa mahal kalau pelayanannya begini.",0,local_service_corpus
+"Pelayanan antarnya nyasar muter-muter padahal titik maps sudah pas, mohon diperbaiki lagi ke depannya.",0,local_service_corpus
+"Drivernya datang tepat waktu sesuai jadwal, cocok buat kirim pesanan harian.",1,local_service_corpus
+"Admin dan kurirnya nyasar muter-muter padahal titik maps sudah pas, sangat mengecewakan.",0,local_service_corpus
+"Armadanya susah dihubungi pas ditanya posisi, pesanan jadi berantakan.",0,local_service_corpus
+"pengiriman sangat teramat lama sampai, mengecewakan",0,courier_delivery_public
+"Pekerja kebersihannya datang tepat waktu bawa alat lengkap, perabotan kembali rapi bebas debu.",1,local_service_corpus
+"Pelayanan antarnya tidak sabaran pas nunggu penerima keluar, sangat mengecewakan.",0,local_service_corpus
+"Drivernya nyetirnya hati-hati banget, bakal langganan terus di sini.",1,local_service_corpus
+"Jasa bersih-bersihnya telaten nyikat kamar mandi sampai kinclong, sangat puas dengan hasil kerjanya.",1,local_service_corpus
+"boleh murah tetapi jangan murahan. produk masih banyak ditolak nya jahitan berantakan, sol longgar dan tidak rapi pengiriman pun di reschedule pending se suka hati penjual tanpa memberikan alasan sebab yang jelas packaging anehnya foto bisa upload",0,courier_delivery_public
+"Mas kurirnya asal naruh paket tanpa konfirmasi, sangat mengecewakan.",0,local_service_corpus
+"Drivernya mengeluh pas diminta antar ke alamat masuk gang, kecewa banget sama layanannya.",0,local_service_corpus
+"Pelayanan antarnya lama banget datangnya hampir sejam, pesanan jadi berantakan.",0,local_service_corpus
+"Drivernya hafal jalan tikus jadi cepat sampai, cocok buat kirim pesanan harian.",1,local_service_corpus
+pengiriman super duper lama tidak recommended.,0,courier_delivery_public
+"Jasa kurirnya fast respon dan gak pake lama, paket sampai dengan aman.",1,local_service_corpus
+"Petugas cleaningnya kerjanya terburu-buru dan asal-asalan, harus dibersihkan ulang sendiri.",0,local_service_corpus
+"maaf, pengiriman ke 2 sangat buruk. 6mati total 4 barang cacat warna hitam hanya 1 pula ganti saja deskripsi bos random",0,courier_delivery_public
+"Supirnya susah dihubungi pas ditanya posisi, kapok pesan pas jam sibuk.",0,local_service_corpus
+"Jasa bersih-bersihnya peralatan yang dibawa kurang lengkap, pelayanan jauh dari harapan.",0,local_service_corpus
+"Jasa bersih-bersihnya sopan dan cekatan membersihkan tiap sudut, rumah jadi wangi dan nyaman lagi.",1,local_service_corpus
+"Jasa kurirnya bantu bawain barang sampai depan pintu, bakal langganan terus di sini.",1,local_service_corpus
+"Drivernya kurang teliti baca catatan pesanan, dus paket jadi penyok pas sampai.",0,local_service_corpus
+"Pekerja kebersihannya kurang ramah dan terlihat malas kerja, kecewa banget sama hasilnya.",0,local_service_corpus
+"Kurirnya tidak sabaran pas nunggu penerima keluar, tidak sesuai dengan ekspektasi awal.",0,local_service_corpus
+"Mas kurirnya sangat komunikatif pas tanya alamat, sangat direkomendasikan!",1,local_service_corpus
+"Mas kurirnya teliti ngecek pesanan sebelum jalan, barang diterima dalam kondisi mulus.",1,local_service_corpus
+"Admin dan kurirnya sopan dan amanah, sangat direkomendasikan!",1,local_service_corpus
+"Drivernya mengeluh pas diminta antar ke alamat masuk gang, bikin pelanggan nunggu kelamaan.",0,local_service_corpus
+"Jasa kurirnya susah dihubungi pas ditanya posisi, kapok pesan pas jam sibuk.",0,local_service_corpus
+"Supirnya mengeluh pas diminta antar ke alamat masuk gang, makanan sudah dingin pas tiba.",0,local_service_corpus
+"Supirnya kurang komunikatif sama sekali, bikin pelanggan nunggu kelamaan.",0,local_service_corpus
+"Admin dan kurirnya kurang komunikatif sama sekali, pesanan jadi berantakan.",0,local_service_corpus
+"Jasa kurirnya sabar nunggu di depan rumah, barang diterima dalam kondisi mulus.",1,local_service_corpus
+"Armadanya telat jauh dari estimasi waktu, bikin pelanggan nunggu kelamaan.",0,local_service_corpus
+"Drivernya kurang komunikatif sama sekali, pesanan jadi berantakan.",0,local_service_corpus
+"Admin dan kurirnya mengeluh pas diminta antar ke alamat masuk gang, dus paket jadi penyok pas sampai.",0,local_service_corpus
+"Admin dan kurirnya teliti ngecek pesanan sebelum jalan, bakal langganan terus di sini.",1,local_service_corpus
+"Admin dan kurirnya sabar nunggu di depan rumah, barang diterima dalam kondisi mulus.",1,local_service_corpus
+"Drivernya datang tepat waktu sesuai jadwal, sangat direkomendasikan!",1,local_service_corpus
+"Mas kurirnya nyasar muter-muter padahal titik maps sudah pas, tidak sesuai dengan ekspektasi awal.",0,local_service_corpus
+"Admin dan kurirnya tidak sabaran pas nunggu penerima keluar, kecewa banget sama layanannya.",0,local_service_corpus
+"Admin dan kurirnya kurang komunikatif sama sekali, sangat mengecewakan.",0,local_service_corpus
+pengiriman cepat. produk bagus,1,courier_delivery_public
+"produk sesuai deskripsi, pengiriman cepat. mantap",1,courier_delivery_public
+"Pelayanan antarnya sangat komunikatif pas tanya alamat, pelayanan bintang lima pokoknya.",1,local_service_corpus
+"produk dan penjual tidak masalah, kurir yang bermasalah",1,courier_delivery_public
+"Kurirnya teliti ngecek pesanan sebelum jalan, ongkirnya juga pas di kantong.",1,local_service_corpus
+"Armadanya sabar nunggu di depan rumah, barang diterima dalam kondisi mulus.",1,local_service_corpus
+"pengiriman cepat, packaging aman barang sesuai deskripsi. Terima Kasih Anda",1,courier_delivery_public
+"Jasa bersih-bersihnya bersih banget nyapu dan ngepel lantainya, harga jasa juga sangat terjangkau.",1,local_service_corpus
+"Kurirnya sabar nunggu di depan rumah, cocok buat kirim pesanan harian.",1,local_service_corpus
+pengiriman cepat dan barang sesuai deskripsi. sukses selalu bos,1,courier_delivery_public
+respons cepat pengiriman barang sesuai contoh terima kasih,1,courier_delivery_public
+"Admin dan kurirnya hafal jalan tikus jadi cepat sampai, sangat direkomendasikan!",1,local_service_corpus
+"Kurirnya teliti ngecek pesanan sebelum jalan, pelayanan bintang lima pokoknya.",1,local_service_corpus
+"Tim cleaningnya kerjanya rapi dan teliti banget, perabotan kembali rapi bebas debu.",1,local_service_corpus
+"Tim cleaningnya kurang teliti masih banyak debu di sudut, kecewa banget sama hasilnya.",0,local_service_corpus
+"Armadanya teliti ngecek pesanan sebelum jalan, ongkirnya juga pas di kantong.",1,local_service_corpus
+"Jasa bersih-bersihnya peralatan yang dibawa kurang lengkap, harus dibersihkan ulang sendiri.",0,local_service_corpus
+bagus. pengiriman cepat original terima kasih ya,1,courier_delivery_public
+"Jasa kurirnya telat jauh dari estimasi waktu, dus paket jadi penyok pas sampai.",0,local_service_corpus
+"Jasa bersih-bersihnya datang tepat waktu bawa alat lengkap, perabotan kembali rapi bebas debu.",1,local_service_corpus
+"Jasa kurirnya asal naruh paket tanpa konfirmasi, kapok pesan pas jam sibuk.",0,local_service_corpus
+"Tim cleaningnya sopan dan cekatan membersihkan tiap sudut, sangat puas dengan hasil kerjanya.",1,local_service_corpus
+"Jasa kurirnya nyasar muter-muter padahal titik maps sudah pas, bikin pelanggan nunggu kelamaan.",0,local_service_corpus
+"cakep. sesuai foto bahan nya bagus, pengiriman cepat",1,courier_delivery_public
+"Drivernya sangat komunikatif pas tanya alamat, ongkirnya juga pas di kantong.",1,local_service_corpus
+"Jasa kurirnya datang tepat waktu sesuai jadwal, gak nyesel pakai jasa ini.",1,local_service_corpus
+layanan pengiriman kurang memuaskan. kardus dlm keadaan penyok untung bagian dalam tidak pecah secara saya pemesanan produk cair,0,courier_delivery_public
+barang bagus dan pengiriman cepat. Terima Kasih,1,courier_delivery_public
+"Tim cleaningnya nyikat kamar mandinya kurang bersih, harus dibersihkan ulang sendiri.",0,local_service_corpus
+"Jasa bersih-bersihnya kurang teliti masih banyak debu di sudut, harus dibersihkan ulang sendiri.",0,local_service_corpus
+"mantap berfungsi secara optimal, pengiriman cepat Terima Kasih",1,courier_delivery_public
+"Staf cleaningnya kerjanya rapi dan teliti banget, harga jasa juga sangat terjangkau.",1,local_service_corpus
+"Admin dan kurirnya fast respon dan gak pake lama, pesanan lengkap sesuai catatan.",1,local_service_corpus
+"Mas kurirnya telat jauh dari estimasi waktu, bikin pelanggan nunggu kelamaan.",0,local_service_corpus
+"Armadanya sangat komunikatif pas tanya alamat, gak nyesel pakai jasa ini.",1,local_service_corpus
+"Pelayanan antarnya fast respon dan gak pake lama, pelayanan bintang lima pokoknya.",1,local_service_corpus
+"Kurirnya sabar nunggu di depan rumah, sangat direkomendasikan!",1,local_service_corpus
+"Petugas cleaningnya kerjanya rapi dan teliti banget, rumah jadi wangi dan nyaman lagi.",1,local_service_corpus
+"Admin dan kurirnya nyetirnya hati-hati banget, bakal langganan terus di sini.",1,local_service_corpus
+"Drivernya teliti ngecek pesanan sebelum jalan, pelayanan bintang lima pokoknya.",1,local_service_corpus
+"pelayanan kurang sigap, berhari dari bertanya baik sampai kesal br dikasih resi itupun tidak valid karena diganti pengiriman dan diinformasikan barang dikirim untung saja sampai walau jelas banget pakai huruf besar minta warna kuning hijau stabilo merah memuaskan lah pokoknya sudah beli mahal.",0,courier_delivery_public
+puas belanja di di sini. pengiriman cepat,1,courier_delivery_public
+"barang bagus, bekerja dengan baik. pengiriman juga cepat",1,courier_delivery_public
+"Drivernya kurang ramah dan terkesan buru-buru, dus paket jadi penyok pas sampai.",0,local_service_corpus
+"Admin dan kurirnya kurang komunikatif sama sekali, tidak sesuai dengan ekspektasi awal.",0,local_service_corpus
+tidak berfungsi. mau diretur tapi berat di ongkir mungkin kedepannya boleh tes terlebih dahulu sebelum dikirim,0,courier_delivery_public
+"klamaan di pengiriman. pesanan urgent pagi pakai ojek online dibiarkan sampai, malah dikirim tiki? besok nya br",0,courier_delivery_public
+"Tim cleaningnya datang telat dari jadwal yang dipesan, kamar mandi masih bau.",0,local_service_corpus
+"Admin dan kurirnya lama banget datangnya hampir sejam, dus paket jadi penyok pas sampai.",0,local_service_corpus
+"kualitas baik, pengiriman cepat. mantap",1,courier_delivery_public
+"Staf cleaningnya kurang teliti masih banyak debu di sudut, kecewa banget sama hasilnya.",0,local_service_corpus
+"sangat kecewa, saya udah tanya ketersediaannya barang dari malam tgl: tanggal 2 dan pemesanan subuh. tanggal 3 bukannya dikirim pagi atau sore ditgl: di tanggal malah di undur terus pengiriman selalu beralasan beberapa kali minta cancel seribu alasan juga seperti begini karena butuh kecepatan converter hdmi nya lainnya terpaksa di toko kota jadi yang paket ini tidak terpakai percuma presentasi senin tadi hitungan sabtu minggu sudah sampai jika J&T tetap buka tahunya 5 siang baru sekarang buang uang disuruh otomatis dibatalkan pun alasannya banyak",0,courier_delivery_public
+"Mas kurirnya tidak sabaran pas nunggu penerima keluar, mohon diperbaiki lagi ke depannya.",0,local_service_corpus
+berfungsi dengan maksimal. pengiriman sangat cepat mantap,1,courier_delivery_public
+"Jasa kurirnya fast respon dan gak pake lama, bakal langganan terus di sini.",1,local_service_corpus
+"pengiriman cepat banget, barang juga sudah dipakai berfungsi dengan baik.",1,courier_delivery_public
+"respons lambat pengiriman lama barang yang di dikirim tidak sesuai, saya kecewa",0,courier_delivery_public
+"kualitas bagus, tebal pengiriman cepat pelayanan baik",1,courier_delivery_public
+"Jasa bersih-bersihnya kurang ramah dan terlihat malas kerja, kecewa banget sama hasilnya.",0,local_service_corpus
+"Mas kurirnya telat jauh dari estimasi waktu, mohon diperbaiki lagi ke depannya.",0,local_service_corpus
+"Mas kurirnya tidak sabaran pas nunggu penerima keluar, kapok pesan pas jam sibuk.",0,local_service_corpus
+"pengiriman cepat banget balibekasi, produk oke",1,courier_delivery_public
+"Jasa kurirnya teliti ngecek pesanan sebelum jalan, sangat direkomendasikan!",1,local_service_corpus
+"Mas kurirnya teliti ngecek pesanan sebelum jalan, gak nyesel pakai jasa ini.",1,local_service_corpus
+"Pekerja kebersihannya nyikat kamar mandinya kurang bersih, harus dibersihkan ulang sendiri.",0,local_service_corpus
+"Pelayanan antarnya hafal jalan tikus jadi cepat sampai, pesanan lengkap sesuai catatan.",1,local_service_corpus
+"kualitas asli, pengiriman cepat memuaskan",1,courier_delivery_public
+"Kurirnya tidak sabaran pas nunggu penerima keluar, kecewa banget sama layanannya.",0,local_service_corpus
+barang sesuai pengiriman cepat belum dicoba semoga semuanya original,1,courier_delivery_public
+"Drivernya kurang komunikatif sama sekali, sangat mengecewakan.",0,local_service_corpus
+"Drivernya telat jauh dari estimasi waktu, bikin pelanggan nunggu kelamaan.",0,local_service_corpus
+saya sangat kecewa belanja di toko ini. respons penjual cuek tanggapan lama begitu datang barang tumpah basah satu minggu baru tidak tahu dikirim nya atau pengiriman,0,courier_delivery_public
+"Jasa kurirnya bantu bawain barang sampai depan pintu, pelayanan bintang lima pokoknya.",1,local_service_corpus
+barang tidak ada. uang dikembalikan sesuai yang dibayarkan plus ongkir tetap berubah padahal volume dan berat justru di barang ditolak sangat mengecewakan dapat,0,courier_delivery_public
+"repon dan pengiriman biasanya aja tidak cepat, buat barang kualitas lumayan tetapi ada kena lem bagian kanan seperti di foto harus nya di cek lagi sebelum dikirim kotak juga hancur banget rapi",0,courier_delivery_public
+"Mas kurirnya hafal jalan tikus jadi cepat sampai, barang diterima dalam kondisi mulus.",1,local_service_corpus
+"Drivernya sopan dan amanah, gak nyesel pakai jasa ini.",1,local_service_corpus
+"Admin dan kurirnya nyasar muter-muter padahal titik maps sudah pas, kecewa banget sama layanannya.",0,local_service_corpus
+"Drivernya asal naruh paket tanpa konfirmasi, ongkir terasa mahal kalau pelayanannya begini.",0,local_service_corpus
+"Supirnya sangat komunikatif pas tanya alamat, cocok buat kirim pesanan harian.",1,local_service_corpus
+"Staf cleaningnya peralatan yang dibawa kurang lengkap, tidak sebanding dengan biaya yang dibayar.",0,local_service_corpus
+"Drivernya susah dihubungi pas ditanya posisi, bikin pelanggan nunggu kelamaan.",0,local_service_corpus
+"Armadanya tidak sabaran pas nunggu penerima keluar, makanan sudah dingin pas tiba.",0,local_service_corpus
+"Pelayanan antarnya lama banget datangnya hampir sejam, mohon diperbaiki lagi ke depannya.",0,local_service_corpus
+"kecewa dengan waktu pengiriman. pemesanan jam 1 5 sengaja pilih same day dibiarkan hari itu juga sampainya karena butuh cepat gendongan ini malah dikirim berikutnya kalau tidak bisa dikirim di yang sama, perlu diaktifkan pilihan kurir samedaynya atau diinformasikan untuk maksimal berapa baru",0,courier_delivery_public
+produk dan pengiriman baik,1,courier_delivery_public
+"charging awal dikirim tetapi indikator tidak nyala, dgnti baru seluruh ongkir dibebankan ke konsumen.",0,courier_delivery_public
+mantap fast respons penjualnya dan pengiriman cepat. rasanya juga enak,1,courier_delivery_public
+"Supirnya lama banget datangnya hampir sejam, makanan sudah dingin pas tiba.",0,local_service_corpus
+"Mas kurirnya susah dihubungi pas ditanya posisi, sangat mengecewakan.",0,local_service_corpus
+"Armadanya telat jauh dari estimasi waktu, kecewa banget sama layanannya.",0,local_service_corpus
+tidak di dikirim. uang gojek hilang deh,0,courier_delivery_public
+"Supirnya asal naruh paket tanpa konfirmasi, tidak sesuai dengan ekspektasi awal.",0,local_service_corpus
+"Pelayanan antarnya teliti ngecek pesanan sebelum jalan, sangat direkomendasikan!",1,local_service_corpus
+"Mas kurirnya nyetirnya hati-hati banget, barang diterima dalam kondisi mulus.",1,local_service_corpus
+pengiriman cepat dan barang sesuai.,1,courier_delivery_public
+"Mas kurirnya sangat komunikatif pas tanya alamat, sangat memuaskan terima kasih!",1,local_service_corpus
+"Jasa kurirnya mengeluh pas diminta antar ke alamat masuk gang, makanan sudah dingin pas tiba.",0,local_service_corpus
+"Mas kurirnya kurang teliti baca catatan pesanan, kapok pesan pas jam sibuk.",0,local_service_corpus
+"Kurirnya lama banget datangnya hampir sejam, dus paket jadi penyok pas sampai.",0,local_service_corpus
+"Mas kurirnya kurang teliti baca catatan pesanan, ongkir terasa mahal kalau pelayanannya begini.",0,local_service_corpus
+"Jasa kurirnya asal naruh paket tanpa konfirmasi, tidak sesuai dengan ekspektasi awal.",0,local_service_corpus
+"Kurirnya hafal jalan tikus jadi cepat sampai, pesanan lengkap sesuai catatan.",1,local_service_corpus
+"Pekerja kebersihannya nyikat kamar mandinya kurang bersih, kamar mandi masih bau.",0,local_service_corpus
+barang sesuai dengan gambar. pengiriman cepat,1,courier_delivery_public
+"barang sudah diterima, pengiriman cepat. belum dicoba semoga tidak ada masalah",1,courier_delivery_public
+"Armadanya fast respon dan gak pake lama, sangat direkomendasikan!",1,local_service_corpus
+"Jasa kurirnya sabar nunggu di depan rumah, cocok buat kirim pesanan harian.",1,local_service_corpus
+"Staf cleaningnya ramah dan mau dengerin arahan, hasilnya memuaskan banget.",1,local_service_corpus
+"Pelayanan antarnya sabar nunggu di depan rumah, sangat memuaskan terima kasih!",1,local_service_corpus
+pengiriman lambat dan toko tidak ramah dalam komunikasi,0,courier_delivery_public
+"Pelayanan antarnya nyetirnya hati-hati banget, ongkirnya juga pas di kantong.",1,local_service_corpus
+"Pelayanan antarnya susah dihubungi pas ditanya posisi, pesanan jadi berantakan.",0,local_service_corpus
+"Drivernya sabar nunggu di depan rumah, cocok buat kirim pesanan harian.",1,local_service_corpus
+"Armadanya kurang teliti baca catatan pesanan, sangat mengecewakan.",0,local_service_corpus
+tidak sesuai yang di pesannya merek apa malah dikirim nya dompet ginian sudah begitu rugi banyak pas diretur ganti ongkir,0,courier_delivery_public
+"Jasa kurirnya kurang komunikatif sama sekali, pesanan jadi berantakan.",0,local_service_corpus
+"respons cepat, pengiriman tepat waktu kue juga bagus banget hiasannya. Rekomendasi",1,courier_delivery_public
+paket gepeng gosend tidak bener pelayanan kurang bertanggung jawab done.,0,courier_delivery_public
+"Kurirnya susah dihubungi pas ditanya posisi, tidak sesuai dengan ekspektasi awal.",0,local_service_corpus
+"barang belum dipakai, pengiriman sangat cepat",1,courier_delivery_public
+"Armadanya lama banget datangnya hampir sejam, ongkir terasa mahal kalau pelayanannya begini.",0,local_service_corpus
+"Pelayanan antarnya kurang teliti baca catatan pesanan, pesanan jadi berantakan.",0,local_service_corpus
+"Drivernya kurang ramah dan terkesan buru-buru, makanan sudah dingin pas tiba.",0,local_service_corpus
+"Admin dan kurirnya asal naruh paket tanpa konfirmasi, pesanan jadi berantakan.",0,local_service_corpus
+"pengiriman lama sekali, diconfirm tidak dibalas padahal online. negative layanan",0,courier_delivery_public
+produk sesuai dengan deskripsi. pengiriman cepat,1,courier_delivery_public
+barang sesuai. pengiriman sangat cepat,1,courier_delivery_public
+"Staf cleaningnya telaten nyikat kamar mandi sampai kinclong, bakal pesan rutin tiap minggu.",1,local_service_corpus
+"Kurirnya datang tepat waktu sesuai jadwal, paket sampai dengan aman.",1,local_service_corpus
+"Drivernya teliti ngecek pesanan sebelum jalan, sangat direkomendasikan!",1,local_service_corpus
+"barang hilangtidak sampai tujuan. resi nyangkut di agen kurir sempat kontak customer service, dan mau tanyakan ke rekannya dulu tapi sekarang tidak ada kejelasan sayang sekali untung ini murah jadi saya juga rugi amat",0,courier_delivery_public
+"sesuai dengan gambar, proses pengiriman cepat",1,courier_delivery_public
+"Petugas cleaningnya kurang ramah dan terlihat malas kerja, lantai masih terasa lengket.",0,local_service_corpus
+"Pelayanan antarnya sopan dan amanah, sangat memuaskan terima kasih!",1,local_service_corpus
+saya memakai jasa jne ya dari tanggal 6 februari sampai 9. sama seperti lamanya pengiriman yang biaya lebih murah kecewa,0,courier_delivery_public
+"Jasa bersih-bersihnya kurang teliti masih banyak debu di sudut, kecewa banget sama hasilnya.",0,local_service_corpus
+"pengiriman cepat, produk sesuai dengan deskripsi",1,courier_delivery_public
+"Mas kurirnya susah dihubungi pas ditanya posisi, tidak sesuai dengan ekspektasi awal.",0,local_service_corpus
+"Jasa kurirnya kurang ramah dan terkesan buru-buru, dus paket jadi penyok pas sampai.",0,local_service_corpus
+"Pekerja kebersihannya kurang teliti masih banyak debu di sudut, kecewa banget sama hasilnya.",0,local_service_corpus
+"Tim cleaningnya kerjanya terburu-buru dan asal-asalan, kecewa banget sama hasilnya.",0,local_service_corpus
+"Kurirnya teliti ngecek pesanan sebelum jalan, sangat memuaskan terima kasih!",1,local_service_corpus
+"Drivernya susah dihubungi pas ditanya posisi, mohon diperbaiki lagi ke depannya.",0,local_service_corpus
+"Supirnya nyasar muter-muter padahal titik maps sudah pas, tidak sesuai dengan ekspektasi awal.",0,local_service_corpus
+"Pelayanan antarnya sangat komunikatif pas tanya alamat, ongkirnya juga pas di kantong.",1,local_service_corpus
+produk sesuai dengan aplikasi dan keterangan. pengiriman juga cepat mantap,1,courier_delivery_public
+"Armadanya susah dihubungi pas ditanya posisi, dus paket jadi penyok pas sampai.",0,local_service_corpus
+"Jasa bersih-bersihnya telaten nyikat kamar mandi sampai kinclong, perabotan kembali rapi bebas debu.",1,local_service_corpus
+"Admin dan kurirnya mengeluh pas diminta antar ke alamat masuk gang, bikin pelanggan nunggu kelamaan.",0,local_service_corpus
+"Pelayanan antarnya sopan dan amanah, sangat direkomendasikan!",1,local_service_corpus
+"Pekerja kebersihannya ramah dan mau dengerin arahan, perabotan kembali rapi bebas debu.",1,local_service_corpus
+"Staf cleaningnya peralatan yang dibawa kurang lengkap, harus dibersihkan ulang sendiri.",0,local_service_corpus
+"Drivernya kurang teliti baca catatan pesanan, tidak sesuai dengan ekspektasi awal.",0,local_service_corpus
+"Kurirnya asal naruh paket tanpa konfirmasi, bikin pelanggan nunggu kelamaan.",0,local_service_corpus
+tolong setiap pengiriman di cek keberadaannya. Terima Kasih,0,courier_delivery_public
+"Drivernya asal naruh paket tanpa konfirmasi, tidak sesuai dengan ekspektasi awal.",0,local_service_corpus
+"pelayanan ramah, pengiriman cepat mantap barang original sukses selalu agan",1,courier_delivery_public
+"pengiriman cepat tapi tidak tajam sama sekali, bahkan untuk ranting kecil sekalipun butuh tenaga lumayan saat digunting.",0,courier_delivery_public
+"Tim cleaningnya datang tepat waktu bawa alat lengkap, hasilnya memuaskan banget.",1,local_service_corpus
+"Supirnya asal naruh paket tanpa konfirmasi, mohon diperbaiki lagi ke depannya.",0,local_service_corpus
+"Jasa kurirnya lama banget datangnya hampir sejam, dus paket jadi penyok pas sampai.",0,local_service_corpus
+"Armadanya gercep banget dan ramah, paket sampai dengan aman.",1,local_service_corpus
+"Drivernya kurang komunikatif sama sekali, mohon diperbaiki lagi ke depannya.",0,local_service_corpus
+pengiriman pertama sudah expired. barang diganti baru tetapi nya terlalu mepet jarak 3 bulan ke tanggal seharusnya dicek dulu sebelum dikirim pembeli,0,courier_delivery_public
+"barang size standar Indonesia. tidak pas banget di kaki tanpa kaos, pengiriman super cepat hanya sehari padahal reguler ok",1,courier_delivery_public
+"barang sesuai, pengiriman cepat mantap recommended",1,courier_delivery_public
+"Pelayanan antarnya sangat komunikatif pas tanya alamat, sangat direkomendasikan!",1,local_service_corpus
+tolong tingkatkan respons cepat. minta dikirim gojek sama hari malah sampai nya besok,0,courier_delivery_public
+"Armadanya kurang ramah dan terkesan buru-buru, tidak sesuai dengan ekspektasi awal.",0,local_service_corpus
+"Mas kurirnya nyetirnya hati-hati banget, paket sampai dengan aman.",1,local_service_corpus
+"Supirnya teliti ngecek pesanan sebelum jalan, barang diterima dalam kondisi mulus.",1,local_service_corpus
+barang bagus. pengiriman cepat,1,courier_delivery_public
+"sangat kecewa, pengiriman lama banget barang nya juga rusak dan penyok jangan tergiur sama harga murah ya temanteman",0,courier_delivery_public
+"penjual sangat tidak responsif, pengiriman lama pengin di cancel awalnya namun karena sudah menginginkannya jadi ya sudahlah.",0,courier_delivery_public
+"Pekerja kebersihannya kurang teliti masih banyak debu di sudut, pelayanan jauh dari harapan.",0,local_service_corpus
+"Jasa kurirnya mengeluh pas diminta antar ke alamat masuk gang, ongkir terasa mahal kalau pelayanannya begini.",0,local_service_corpus
+"Jasa kurirnya sangat komunikatif pas tanya alamat, sangat memuaskan terima kasih!",1,local_service_corpus
+"Kurirnya sopan dan amanah, ongkirnya juga pas di kantong.",1,local_service_corpus
+"Drivernya lama banget datangnya hampir sejam, bikin pelanggan nunggu kelamaan.",0,local_service_corpus
+"Kurirnya mengeluh pas diminta antar ke alamat masuk gang, kecewa banget sama layanannya.",0,local_service_corpus
+"Admin dan kurirnya mengeluh pas diminta antar ke alamat masuk gang, ongkir terasa mahal kalau pelayanannya begini.",0,local_service_corpus
+"Staf cleaningnya kerjanya rapi dan teliti banget, sangat puas dengan hasil kerjanya.",1,local_service_corpus
+"Petugas cleaningnya kurang teliti masih banyak debu di sudut, kecewa banget sama hasilnya.",0,local_service_corpus
+pengiriman cepat dan kualitas barang oke. mantap,1,courier_delivery_public
+"Supirnya nyasar muter-muter padahal titik maps sudah pas, kapok pesan pas jam sibuk.",0,local_service_corpus
+"Supirnya kurang komunikatif sama sekali, kapok pesan pas jam sibuk.",0,local_service_corpus
+"Jasa kurirnya gercep banget dan ramah, paket sampai dengan aman.",1,local_service_corpus
+"Armadanya bantu bawain barang sampai depan pintu, gak nyesel pakai jasa ini.",1,local_service_corpus
+"Drivernya nyasar muter-muter padahal titik maps sudah pas, kecewa banget sama layanannya.",0,local_service_corpus
+"barang sesuai deskripsi dan bagus. bahan berkualitas, pengiriman cepat terima kasih",1,courier_delivery_public
+"Mas kurirnya bantu bawain barang sampai depan pintu, gak nyesel pakai jasa ini.",1,local_service_corpus
+"kali ini belanja disini: di sini sangat mengecewakan free ongkir, biasanya dikirim dengan sih cepat reguler. tapi dikirimnya dengan halu kardus penyok terbuka berantakan buruk dan jenis delivery tidak sesuai yang ada diaplikasi",0,courier_delivery_public
+barang sudah diterima dan di coba. pengiriman sangat cepat juga,1,courier_delivery_public
+"Armadanya nyetirnya hati-hati banget, paket sampai dengan aman.",1,local_service_corpus
+"Pelayanan antarnya kurang teliti baca catatan pesanan, kecewa banget sama layanannya.",0,local_service_corpus
+"Jasa kurirnya sopan dan amanah, sangat memuaskan terima kasih!",1,local_service_corpus
+"Mas kurirnya hafal jalan tikus jadi cepat sampai, pesanan lengkap sesuai catatan.",1,local_service_corpus
+"Kurirnya telat jauh dari estimasi waktu, dus paket jadi penyok pas sampai.",0,local_service_corpus
+"Drivernya tidak sabaran pas nunggu penerima keluar, sangat mengecewakan.",0,local_service_corpus
+pengiriman barang cepat sekali.,1,courier_delivery_public
+sangat mengecewakan. mengira dapat bonus ternyata zonk gara-gara penawaran paksa ektra pengiriman hati teman-teman sama jebakan free ongkir ini yang menghilangkan menghapu,0,courier_delivery_public
+"sesuai gambar, pengiriman rapi dan cepat trimksih",1,courier_delivery_public
+"Admin dan kurirnya nyetirnya hati-hati banget, pesanan lengkap sesuai catatan.",1,local_service_corpus
+"pengalaman pertama beli kulkas secara online, alhamdulillah pengiriman dan pengemasan baik produk diterima dengan tanpa kerusakan kualitas bagus. harga lebih miring dibanding langsung ke toko",1,courier_delivery_public
+"Pelayanan antarnya teliti ngecek pesanan sebelum jalan, cocok buat kirim pesanan harian.",1,local_service_corpus
+mantap. pengiriman jos gandos,1,courier_delivery_public
+"Mas kurirnya fast respon dan gak pake lama, pelayanan bintang lima pokoknya.",1,local_service_corpus
+"Jasa bersih-bersihnya datang telat dari jadwal yang dipesan, lantai masih terasa lengket.",0,local_service_corpus
+"Kurirnya mengeluh pas diminta antar ke alamat masuk gang, bikin pelanggan nunggu kelamaan.",0,local_service_corpus
+"Pelayanan antarnya nyasar muter-muter padahal titik maps sudah pas, sangat mengecewakan.",0,local_service_corpus
+"pengiriman lambat, seminggu baru sampai. bagi yang membutuhkan cepat lebih baik beli di supermarket langsung",0,courier_delivery_public
+excellent produk 1star fast respons pengiriman cheap harga working normally,1,courier_delivery_public
+"Drivernya fast respon dan gak pake lama, pelayanan bintang lima pokoknya.",1,local_service_corpus
+"Jasa kurirnya nyetirnya hati-hati banget, pesanan lengkap sesuai catatan.",1,local_service_corpus
+"Pelayanan antarnya datang tepat waktu sesuai jadwal, cocok buat kirim pesanan harian.",1,local_service_corpus
+"Mas kurirnya kurang teliti baca catatan pesanan, mohon diperbaiki lagi ke depannya.",0,local_service_corpus
+"barang sesuai, tapi pengiriman masalah mustinya gran cepat jadi nunda 3 hari",0,courier_delivery_public
+"Staf cleaningnya datang telat dari jadwal yang dipesan, tidak sebanding dengan biaya yang dibayar.",0,local_service_corpus
+"barang sesuai pesanan, pengiriman cepat terima kasih",1,courier_delivery_public
+transaksi cepat menggunakan gojek,1,courier_delivery_public
+"Admin dan kurirnya telat jauh dari estimasi waktu, pesanan jadi berantakan.",0,local_service_corpus
+"Admin dan kurirnya telat jauh dari estimasi waktu, tidak sesuai dengan ekspektasi awal.",0,local_service_corpus
+"Armadanya kurang teliti baca catatan pesanan, ongkir terasa mahal kalau pelayanannya begini.",0,local_service_corpus
+"Jasa kurirnya asal naruh paket tanpa konfirmasi, mohon diperbaiki lagi ke depannya.",0,local_service_corpus
+"Mas kurirnya fast respon dan gak pake lama, bakal langganan terus di sini.",1,local_service_corpus
+"cepat pengiriman mantap, barang ok",1,courier_delivery_public
+"Pelayanan antarnya kurang teliti baca catatan pesanan, ongkir terasa mahal kalau pelayanannya begini.",0,local_service_corpus
+"Petugas cleaningnya bersih banget nyapu dan ngepel lantainya, harga jasa juga sangat terjangkau.",1,local_service_corpus
+"Pelayanan antarnya nyetirnya hati-hati banget, pelayanan bintang lima pokoknya.",1,local_service_corpus
+"Admin dan kurirnya gercep banget dan ramah, sangat direkomendasikan!",1,local_service_corpus
+"Drivernya mengeluh pas diminta antar ke alamat masuk gang, tidak sesuai dengan ekspektasi awal.",0,local_service_corpus
+"Kurirnya sangat komunikatif pas tanya alamat, sangat memuaskan terima kasih!",1,local_service_corpus
+"Jasa bersih-bersihnya datang telat dari jadwal yang dipesan, kamar mandi masih bau.",0,local_service_corpus
+pengiriman cepat sampai dan pengemasannya bagus,1,courier_delivery_public
+"Supirnya gercep banget dan ramah, gak nyesel pakai jasa ini.",1,local_service_corpus
+"Pelayanan antarnya kurang teliti baca catatan pesanan, makanan sudah dingin pas tiba.",0,local_service_corpus
+ukuran adapun warna sesuai deskripsi pengiriman cepat,1,courier_delivery_public
+barang sesuai deskripsi. pengiriman cepat,1,courier_delivery_public
+"Pekerja kebersihannya kerjanya rapi dan teliti banget, sangat puas dengan hasil kerjanya.",1,local_service_corpus
+"Jasa kurirnya susah dihubungi pas ditanya posisi, makanan sudah dingin pas tiba.",0,local_service_corpus
+"Supirnya tidak sabaran pas nunggu penerima keluar, bikin pelanggan nunggu kelamaan.",0,local_service_corpus
+"Drivernya telat jauh dari estimasi waktu, kecewa banget sama layanannya.",0,local_service_corpus
+mau cancel ganti tgl: tanggal pengiriman saja banyak cincong,0,courier_delivery_public
+"pengiriman cepat, barang oke",1,courier_delivery_public
+produk berfungsi dengan baik. pengiriman cepat centimeter sayang driver gosendnya minta uang parkir,1,courier_delivery_public
+"pengiriman cepat, Terima Kasih",1,courier_delivery_public
+"Drivernya sabar nunggu di depan rumah, sangat memuaskan terima kasih!",1,local_service_corpus
+"Admin dan kurirnya sabar nunggu di depan rumah, pelayanan bintang lima pokoknya.",1,local_service_corpus
+"hatur nuhun kk, respons dan pengiriman oke.",1,courier_delivery_public
+"Armadanya datang tepat waktu sesuai jadwal, ongkirnya juga pas di kantong.",1,local_service_corpus
+"Armadanya datang tepat waktu sesuai jadwal, cocok buat kirim pesanan harian.",1,local_service_corpus
+"Jasa kurirnya sabar nunggu di depan rumah, pesanan lengkap sesuai catatan.",1,local_service_corpus
+"Jasa kurirnya hafal jalan tikus jadi cepat sampai, pesanan lengkap sesuai catatan.",1,local_service_corpus
+"Pelayanan antarnya telat jauh dari estimasi waktu, dus paket jadi penyok pas sampai.",0,local_service_corpus
+"Jasa bersih-bersihnya datang telat dari jadwal yang dipesan, harus dibersihkan ulang sendiri.",0,local_service_corpus
+"Kurirnya hafal jalan tikus jadi cepat sampai, gak nyesel pakai jasa ini.",1,local_service_corpus
+"pengiriman cepat, barang sesuai.",1,courier_delivery_public
+barang oke sesuai gambar pengiriman cepat,1,courier_delivery_public
+"Staf cleaningnya kurang teliti masih banyak debu di sudut, tidak sebanding dengan biaya yang dibayar.",0,local_service_corpus
+"produk sesuai dan kualitas oke, pengiriman juga cepat",1,courier_delivery_public
+"beli 2 kotak isi total buah Gimana terdapat 5 yang sudah jamuran. padahal paket langsung dibuka sesaat setelah diantar kurir dan expire date juga masih 1 bulan lebih coba cek ulasan, banyak pembeli mengalami kendala berjamur jelek sekali kontrol kualitas susu ini kasian reputasi toko mengikuti rusak garagara produk tidak dijaga reputasinya oleh pemilik maaf ya Kakak penjual jujur mungkin bisa disampaikan kepada produsen agar memperbaiki produknya",0,courier_delivery_public
+"mengecewakan tidak sesuai deskripsi panjangnya ternyata centimeter, di pesan 3 ps semuanya ajukan komplain malah rugi ongkir. sial deh?",0,courier_delivery_public
+"barang lumayan, pengiriman cepat",1,courier_delivery_public
+"Petugas cleaningnya bersih banget nyapu dan ngepel lantainya, perabotan kembali rapi bebas debu.",1,local_service_corpus
+"Pekerja kebersihannya datang telat dari jadwal yang dipesan, kecewa banget sama hasilnya.",0,local_service_corpus
+"Tim cleaningnya kurang ramah dan terlihat malas kerja, tidak sebanding dengan biaya yang dibayar.",0,local_service_corpus
+"Kurirnya gercep banget dan ramah, pesanan lengkap sesuai catatan.",1,local_service_corpus
+"pengiriman lama, ditanya dulu baru sadar",0,courier_delivery_public
+"saya pernah usaha jadi tidak mau menjelekan orang, saya Toleransi kalau pertama beli colokan rusak anggap kurir tapi transaksi kedua ini lampu 2dari 3 hanya nyala setengah bagaimana admin jualan tidak cek dulu sebelum pac di dikirim. jujur saya kecewa barang mungkin murah tapi bukan yang dong cukup terakhir kali belanja di toko?",0,courier_delivery_public
+murah. tetapi tidak murahan keren pengiriman cepat,1,courier_delivery_public
+"Jasa kurirnya sopan dan amanah, ongkirnya juga pas di kantong.",1,local_service_corpus
+"pengiriman lama banget, dough nya juga jelek tidak lentur seperti biasanya",0,courier_delivery_public
+"Armadanya tidak sabaran pas nunggu penerima keluar, pesanan jadi berantakan.",0,local_service_corpus
+"Jasa kurirnya datang tepat waktu sesuai jadwal, ongkirnya juga pas di kantong.",1,local_service_corpus
+fast respons delivery kurir juga ramah terima kasih,1,courier_delivery_public
+"Admin dan kurirnya gercep banget dan ramah, barang diterima dalam kondisi mulus.",1,local_service_corpus
+"Jasa bersih-bersihnya kerjanya rapi dan teliti banget, rumah jadi wangi dan nyaman lagi.",1,local_service_corpus
+"Pekerja kebersihannya peralatan yang dibawa kurang lengkap, kecewa banget sama hasilnya.",0,local_service_corpus
+"Admin dan kurirnya lama banget datangnya hampir sejam, kapok pesan pas jam sibuk.",0,local_service_corpus
+"Drivernya kurang teliti baca catatan pesanan, ongkir terasa mahal kalau pelayanannya begini.",0,local_service_corpus
+"Admin dan kurirnya fast respon dan gak pake lama, bakal langganan terus di sini.",1,local_service_corpus
+"pengiriman lambat, pas datang barang juga sudah sobek debuan. ?",0,courier_delivery_public
+"Pelayanan antarnya bantu bawain barang sampai depan pintu, bakal langganan terus di sini.",1,local_service_corpus
+"Drivernya datang tepat waktu sesuai jadwal, pelayanan bintang lima pokoknya.",1,local_service_corpus
+"Kurirnya kurang ramah dan terkesan buru-buru, bikin pelanggan nunggu kelamaan.",0,local_service_corpus
+notrecomedet respons lambat pengiriman penjual tidak ramah janji mau beri bonus,0,courier_delivery_public
+"Petugas cleaningnya kurang ramah dan terlihat malas kerja, harus dibersihkan ulang sendiri.",0,local_service_corpus
+"Drivernya sabar nunggu di depan rumah, sangat direkomendasikan!",1,local_service_corpus
+produk keluar of stock dipakai nomor resi pengiriman sebelumnya. saya sampai curiga sama tetangga dan kurir jne memang sudah dikasih barang pengganti tapi tetap saja ketidak telitian kalian membuat hubungan dengan orang lain tidak baik mohon diperbaiki ke depannya,0,courier_delivery_public
+"Armadanya kurang teliti baca catatan pesanan, makanan sudah dingin pas tiba.",0,local_service_corpus
+respons penjual sigap. pengiriman cepat terima kasih,1,courier_delivery_public
+"pesanan sesuai deskripsi, pengiriman cepat",1,courier_delivery_public
+"Mas kurirnya teliti ngecek pesanan sebelum jalan, ongkirnya juga pas di kantong.",1,local_service_corpus
+"Armadanya lama banget datangnya hampir sejam, dus paket jadi penyok pas sampai.",0,local_service_corpus
+"Kurirnya fast respon dan gak pake lama, pelayanan bintang lima pokoknya.",1,local_service_corpus
+agak kecewa karena isinya tumpah sampai setengah dan pengiriman juga lama.,0,courier_delivery_public
+"Admin dan kurirnya lama banget datangnya hampir sejam, mohon diperbaiki lagi ke depannya.",0,local_service_corpus
+"ekspedisi pengiriman lama banget, pas mengajukan komplain baru di dikirim. haduh",0,courier_delivery_public
+"Admin dan kurirnya lama banget datangnya hampir sejam, sangat mengecewakan.",0,local_service_corpus
+"Supirnya kurang komunikatif sama sekali, pesanan jadi berantakan.",0,local_service_corpus
+"Kurirnya nyasar muter-muter padahal titik maps sudah pas, makanan sudah dingin pas tiba.",0,local_service_corpus
+pengiriman cepat dan sesuai pesanan,1,courier_delivery_public
+"Admin dan kurirnya sabar nunggu di depan rumah, paket sampai dengan aman.",1,local_service_corpus
+masalah pada pengiriman seperti biasanya,0,courier_delivery_public
+barang nya seperti bekas ya agan. tapi pengiriman cepat,0,courier_delivery_public
+"Supirnya kurang komunikatif sama sekali, ongkir terasa mahal kalau pelayanannya begini.",0,local_service_corpus
+"Kurirnya nyasar muter-muter padahal titik maps sudah pas, tidak sesuai dengan ekspektasi awal.",0,local_service_corpus
+pesan 2 yang di dikirim cuma 1 udah bayar ongkir kilogram lagi rugi kapok beli di sini,0,courier_delivery_public
+"Mas kurirnya tidak sabaran pas nunggu penerima keluar, makanan sudah dingin pas tiba.",0,local_service_corpus
+"harga bersahabat, pengiriman sangat cepat barangnya oke",1,courier_delivery_public
+"Jasa kurirnya sangat komunikatif pas tanya alamat, pelayanan bintang lima pokoknya.",1,local_service_corpus
+"Pekerja kebersihannya kerjanya rapi dan teliti banget, perabotan kembali rapi bebas debu.",1,local_service_corpus
+"Admin dan kurirnya datang tepat waktu sesuai jadwal, paket sampai dengan aman.",1,local_service_corpus
+"pengiriman rapi, paket cepat sampai produk ok sesuai deskripsi",1,courier_delivery_public
+"Armadanya mengeluh pas diminta antar ke alamat masuk gang, bikin pelanggan nunggu kelamaan.",0,local_service_corpus
+"barang datang tidak sesuai gambar, bisa di pakai rusak pengaturan aliran air nya itung itungamal aza harga flash sale dan ongkir 1k",0,courier_delivery_public
+"Pelayanan antarnya sabar nunggu di depan rumah, pelayanan bintang lima pokoknya.",1,local_service_corpus
+"Jasa bersih-bersihnya telaten nyikat kamar mandi sampai kinclong, bakal pesan rutin tiap minggu.",1,local_service_corpus
+"Kurirnya gercep banget dan ramah, ongkirnya juga pas di kantong.",1,local_service_corpus
+"Kurirnya kurang teliti baca catatan pesanan, makanan sudah dingin pas tiba.",0,local_service_corpus
+"Drivernya sangat komunikatif pas tanya alamat, cocok buat kirim pesanan harian.",1,local_service_corpus
+"pengiriman cepat, penjual sangat resfonsif. barang sesuai dengan gambar belum di coba semoga berfungsi seperti yang harapkn",1,courier_delivery_public
+"Petugas cleaningnya telaten nyikat kamar mandi sampai kinclong, perabotan kembali rapi bebas debu.",1,local_service_corpus
+"Pelayanan antarnya susah dihubungi pas ditanya posisi, ongkir terasa mahal kalau pelayanannya begini.",0,local_service_corpus
+"beli barang tidak bisa pakai, giliran minta kembali uang dipotong ongkir. dibalikin mau gamau ngikutin",0,courier_delivery_public
+"Pekerja kebersihannya kurang ramah dan terlihat malas kerja, pelayanan jauh dari harapan.",0,local_service_corpus
+"Pekerja kebersihannya telaten nyikat kamar mandi sampai kinclong, hasilnya memuaskan banget.",1,local_service_corpus
+"barang sesuai pesanan, pengiriman cepat ppacking rapi good",1,courier_delivery_public
+"Drivernya asal naruh paket tanpa konfirmasi, makanan sudah dingin pas tiba.",0,local_service_corpus
+"Mas kurirnya fast respon dan gak pake lama, paket sampai dengan aman.",1,local_service_corpus
+"Admin dan kurirnya sopan dan amanah, cocok buat kirim pesanan harian.",1,local_service_corpus
+pengiriman cepat dan sesuai spesifikasi,1,courier_delivery_public
+"Pekerja kebersihannya datang telat dari jadwal yang dipesan, pelayanan jauh dari harapan.",0,local_service_corpus
+"Mas kurirnya lama banget datangnya hampir sejam, tidak sesuai dengan ekspektasi awal.",0,local_service_corpus
+"Supirnya kurang komunikatif sama sekali, makanan sudah dingin pas tiba.",0,local_service_corpus
+"barang sesuai, pengiriman cepat mantap",1,courier_delivery_public
+"toko ini luar biasanya keren kalau buat saya, bisa retur barang bahkan sampai dikirim balik dan uang pengiriman ditanggung tokonya. 2 jempol",1,courier_delivery_public
+"pengiriman cepat, kualitas sangat bagus tidak ada yang cacat pengemasan kuat dan rapi kokoh banget menyangka besar. terima kasih sukses selalu?",1,courier_delivery_public
+"Supirnya susah dihubungi pas ditanya posisi, makanan sudah dingin pas tiba.",0,local_service_corpus
+"Drivernya asal naruh paket tanpa konfirmasi, bikin pelanggan nunggu kelamaan.",0,local_service_corpus
+"Armadanya bantu bawain barang sampai depan pintu, pelayanan bintang lima pokoknya.",1,local_service_corpus
+"Pekerja kebersihannya nyikat kamar mandinya kurang bersih, tidak sebanding dengan biaya yang dibayar.",0,local_service_corpus
+"Supirnya tidak sabaran pas nunggu penerima keluar, makanan sudah dingin pas tiba.",0,local_service_corpus
+"Drivernya telat jauh dari estimasi waktu, kapok pesan pas jam sibuk.",0,local_service_corpus
+"Armadanya teliti ngecek pesanan sebelum jalan, paket sampai dengan aman.",1,local_service_corpus
+"Mas kurirnya kurang ramah dan terkesan buru-buru, tidak sesuai dengan ekspektasi awal.",0,local_service_corpus
+produk sesuai deskripsi dan pengiriman cepat sampainya.,1,courier_delivery_public
+"Supirnya sopan dan amanah, pesanan lengkap sesuai catatan.",1,local_service_corpus
+"Tim cleaningnya datang telat dari jadwal yang dipesan, lantai masih terasa lengket.",0,local_service_corpus
+"Armadanya bantu bawain barang sampai depan pintu, barang diterima dalam kondisi mulus.",1,local_service_corpus
+"Jasa bersih-bersihnya kerjanya rapi dan teliti banget, hasilnya memuaskan banget.",1,local_service_corpus
+"Kurirnya nyetirnya hati-hati banget, bakal langganan terus di sini.",1,local_service_corpus
+pesanan sesuai. enak pengiriman cepat,1,courier_delivery_public
+"Kurirnya tidak sabaran pas nunggu penerima keluar, sangat mengecewakan.",0,local_service_corpus
+"Jasa bersih-bersihnya kurang ramah dan terlihat malas kerja, pelayanan jauh dari harapan.",0,local_service_corpus
+"barang sesuai, pengiriman cepat. terima kasih",1,courier_delivery_public
+"terima kasih, barang sesuai pesanan bagus dan cepat dalam pengiriman.",1,courier_delivery_public
+"Kurirnya kurang teliti baca catatan pesanan, kecewa banget sama layanannya.",0,local_service_corpus
+"Pelayanan antarnya nyetirnya hati-hati banget, paket sampai dengan aman.",1,local_service_corpus
+"Jasa bersih-bersihnya kerjanya rapi dan teliti banget, perabotan kembali rapi bebas debu.",1,local_service_corpus
+"selalu puas belanja disini: di sini, udah ketiga kalinya beli. pengiriman cepat respons",1,courier_delivery_public
+"Drivernya sopan dan amanah, sangat direkomendasikan!",1,local_service_corpus
+"Pelayanan antarnya telat jauh dari estimasi waktu, ongkir terasa mahal kalau pelayanannya begini.",0,local_service_corpus
+"Pekerja kebersihannya datang tepat waktu bawa alat lengkap, bakal pesan rutin tiap minggu.",1,local_service_corpus
+"Staf cleaningnya kurang ramah dan terlihat malas kerja, lantai masih terasa lengket.",0,local_service_corpus
+"barang yang dikirim tidak dicoba terlebih dulu sehingga ada 1 buah berfungsi, mau diretur ongkir nya lebih mahal dari harga jadi kecewa",0,courier_delivery_public
+"Tim cleaningnya kerjanya terburu-buru dan asal-asalan, kamar mandi masih bau.",0,local_service_corpus
+"Mas kurirnya sopan dan amanah, cocok buat kirim pesanan harian.",1,local_service_corpus
+"Admin dan kurirnya kurang teliti baca catatan pesanan, sangat mengecewakan.",0,local_service_corpus
+"Armadanya sopan dan amanah, pesanan lengkap sesuai catatan.",1,local_service_corpus
+"Supirnya teliti ngecek pesanan sebelum jalan, paket sampai dengan aman.",1,local_service_corpus
+"Pekerja kebersihannya bersih banget nyapu dan ngepel lantainya, bakal pesan rutin tiap minggu.",1,local_service_corpus
+"Jasa kurirnya asal naruh paket tanpa konfirmasi, ongkir terasa mahal kalau pelayanannya begini.",0,local_service_corpus
+mantap pengiriman cepat barang oke sesuai gambar penjual fast respons,1,courier_delivery_public
+"Kurirnya sabar nunggu di depan rumah, gak nyesel pakai jasa ini.",1,local_service_corpus
+oke. pengiriman cepat banget malam itu juga dikirim,1,courier_delivery_public
+barang oke pengiriman super cepat,1,courier_delivery_public
+"Pelayanan antarnya sabar nunggu di depan rumah, bakal langganan terus di sini.",1,local_service_corpus
+"Admin dan kurirnya nyetirnya hati-hati banget, sangat direkomendasikan!",1,local_service_corpus
+"Armadanya bantu bawain barang sampai depan pintu, ongkirnya juga pas di kantong.",1,local_service_corpus
+"Pelayanan antarnya kurang ramah dan terkesan buru-buru, sangat mengecewakan.",0,local_service_corpus
+"Jasa kurirnya kurang teliti baca catatan pesanan, ongkir terasa mahal kalau pelayanannya begini.",0,local_service_corpus
+respons dan pengiriman cepat. kualitas ok recommendation banget,1,courier_delivery_public
+"Kurirnya sopan dan amanah, sangat memuaskan terima kasih!",1,local_service_corpus
+"Pelayanan antarnya asal naruh paket tanpa konfirmasi, bikin pelanggan nunggu kelamaan.",0,local_service_corpus
+"Armadanya kurang ramah dan terkesan buru-buru, pesanan jadi berantakan.",0,local_service_corpus
+"Kurirnya datang tepat waktu sesuai jadwal, gak nyesel pakai jasa ini.",1,local_service_corpus
+"Mas kurirnya susah dihubungi pas ditanya posisi, mohon diperbaiki lagi ke depannya.",0,local_service_corpus
+"mungkin pada saat pengiriman, alangkah sebaiknya kalau di bungkus kardus. dari lembar 1 bolong semoga kedepan lebih baik lagi",0,courier_delivery_public
+"Armadanya sangat komunikatif pas tanya alamat, ongkirnya juga pas di kantong.",1,local_service_corpus
+"barang sesuai, dapat digunakan dengan baik. pengiriman waktu terima kasih",1,courier_delivery_public
+pengiriman cepat dan kualitas produk baik.,1,courier_delivery_public
+"Staf cleaningnya kerjanya terburu-buru dan asal-asalan, harus dibersihkan ulang sendiri.",0,local_service_corpus
+"Drivernya lama banget datangnya hampir sejam, dus paket jadi penyok pas sampai.",0,local_service_corpus
+"respons pengiriman sangat lambat. status sengaja dirubah ke agar tidak ada batas waktu batal otomatis tapi barang dikirimkirim berubah jadi sampai resi keluar 3 hari, baru kurir berhasil pickup payah",0,courier_delivery_public
+"Supirnya tidak sabaran pas nunggu penerima keluar, tidak sesuai dengan ekspektasi awal.",0,local_service_corpus
+"sekelas official toko begini ini? demi rating pengiriman hahaha mending gausah di proses deh, udah basi banget pemesanan kapan dikirim",0,courier_delivery_public
+"barang rusak tidak bisa nyala, minta diretur malah ongkir returnya ditanggung pembeli. kalau mau jualan jangan cari untung saja tapi perhatikan juga konsumen",0,courier_delivery_public
+"Armadanya asal naruh paket tanpa konfirmasi, kapok pesan pas jam sibuk.",0,local_service_corpus
+"Petugas cleaningnya peralatan yang dibawa kurang lengkap, kecewa banget sama hasilnya.",0,local_service_corpus
+pengiriman nya lama sekali,0,courier_delivery_public
+"Drivernya susah dihubungi pas ditanya posisi, makanan sudah dingin pas tiba.",0,local_service_corpus
+"Tim cleaningnya kurang ramah dan terlihat malas kerja, kecewa banget sama hasilnya.",0,local_service_corpus
+"Jasa kurirnya kurang teliti baca catatan pesanan, mohon diperbaiki lagi ke depannya.",0,local_service_corpus
+"produk tidak berfungsi baik, toko tidak amanah malah pembeli disuruh balikkin lagi buang ongkir aza 2x jangan beli disini: di sini",0,courier_delivery_public
+"Armadanya bantu bawain barang sampai depan pintu, sangat direkomendasikan!",1,local_service_corpus
+"Kurirnya kurang teliti baca catatan pesanan, dus paket jadi penyok pas sampai.",0,local_service_corpus
+"Kurirnya mengeluh pas diminta antar ke alamat masuk gang, dus paket jadi penyok pas sampai.",0,local_service_corpus
+"pengiriman lama, prosesnya juga",0,courier_delivery_public
+"Tim cleaningnya ramah dan mau dengerin arahan, rumah jadi wangi dan nyaman lagi.",1,local_service_corpus
